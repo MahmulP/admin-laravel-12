@@ -1,6 +1,6 @@
 # Laravel Admin Dashboard Template
 
-A modern, responsive admin dashboard template built with Laravel 11 and Bootstrap 5. This project provides a solid foundation for building admin panels with reusable components and clean architecture.
+A modern, responsive admin dashboard template built with Laravel 12 and Bootstrap 5. This project provides a solid foundation for building admin panels with reusable components and clean architecture.
 
 ## About This Project
 
@@ -37,7 +37,7 @@ This Laravel Admin Dashboard Template is designed to help developers quickly boo
 1. **Clone the repository**
    ```bash
    git clone https://github.com/MahmulP/admin-laravel-12.git
-   cd sewa
+   cd <project-folder>
    ```
 
 2. **Install PHP dependencies**
